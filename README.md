@@ -1,3 +1,5 @@
+
+
 # AI资讯微信公众号智能体 / AI News WeChat Agent
 
 [中文](#中文) | [English](#english)
@@ -30,8 +32,8 @@
 
 1. 克隆仓库
 ```bash
-git clone https://github.com/zengzhengtx/wechatAgent.git
-cd wechatAgent
+git clone https://github.com/zengzhengtx/ai-wechat-news-agent.git
+cd ai-wechat-news-agent
 ```
 
 2. 创建虚拟环境（推荐）
@@ -105,7 +107,7 @@ python main.py
 ### 项目结构
 
 ```
-wechatAgent/
+ai-wechat-news-agent/
 ├── src/
 │   ├── agent/       # 智能体核心逻辑
 │   ├── tools/       # 工具集合
@@ -172,8 +174,8 @@ An AI agent based on the smolagents framework that automatically fetches the lat
 
 1. Clone the repository
 ```bash
-git clone https://github.com/zengzhengtx/wechatAgent.git
-cd wechatAgent
+git clone https://github.com/zengzhengtx/ai-wechat-news-agent.git
+cd ai-wechat-news-agent
 ```
 
 2. Create virtual environment (recommended)
@@ -247,7 +249,7 @@ Edit the `config.yaml` file to customize the agent's behavior:
 ### Project Structure
 
 ```
-wechatAgent/
+ai-wechat-news-agent/
 ├── src/
 │   ├── agent/       # Agent core logic
 │   ├── tools/       # Tool collection
